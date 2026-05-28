@@ -1,0 +1,20 @@
+html {
+  scroll-behavior: smooth;
+}
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', sans-serif;
+  background: #0A0A0A;
+  color: white;
+}
+
+body {
+  margin: 0;
+  background: #0A0A0A;
+  overflow-x: hidden;
+}
+
+.serif {
+  font-family: 'Cormorant Garamond', serif;
+}
