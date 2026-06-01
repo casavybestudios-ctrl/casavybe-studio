@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
 import logo from "../assets/logo.png";
+import { Link, useLocation } from "react-router-dom";
 
 export default function Navbar() {
 
   const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
 
@@ -44,30 +46,67 @@ export default function Navbar() {
         </div>
 
         {/* MENU */}
-        <ul className="hidden md:flex items-center gap-12 uppercase text-[12px] tracking-[2px] text-white/80">
+        <ul className="hidden md:flex items-center gap-12 uppercase text-[12px] tracking-[2px]">
 
-          <li className="hover:text-[#C8A96B] transition duration-300 cursor-pointer">
-            Home
-          </li>
+  <Link to="/">
+    <li
+      className={`cursor-pointer transition duration-300 ${
+        location.pathname === "/"
+          ? "text-[#C8A96B]"
+          : "text-white/80 hover:text-[#C8A96B]"
+      }`}
+    >
+      Home
+    </li>
+  </Link>
 
-          <li className="hover:text-[#C8A96B] transition duration-300 cursor-pointer">
-            About
-          </li>
+  <Link to="/about">
+    <li
+      className={`cursor-pointer transition duration-300 ${
+        location.pathname === "/about"
+          ? "text-[#C8A96B]"
+          : "text-white/80 hover:text-[#C8A96B]"
+      }`}
+    >
+      About
+    </li>
+  </Link>
 
-          <li className="hover:text-[#C8A96B] transition duration-300 cursor-pointer">
-            Services
-          </li>
+  <Link to="/services">
+  <li
+    className={`cursor-pointer transition duration-300 ${
+      location.pathname === "/services"
+        ? "text-[#C8A96B]"
+        : "text-white/80 hover:text-[#C8A96B]"
+    }`}
+  >
+    Services
+  </li>
+</Link>
 
-          <li className="hover:text-[#C8A96B] transition duration-300 cursor-pointer">
-            Projects
-          </li>
+ <Link
+  to="/projects"
+  className={`transition duration-300 cursor-pointer ${
+    location.pathname === "/projects"
+      ? "text-[#C8A96B]"
+      : "hover:text-[#C8A96B]"
+  }`}
+>
+  Projects
+</Link>
 
-          <li className="hover:text-[#C8A96B] transition duration-300 cursor-pointer">
-            Contact
-          </li>
+  <Link
+  to="/contact"
+  className={`transition duration-300 cursor-pointer ${
+    location.pathname === "/contact"
+      ? "text-[#C8A96B]"
+      : "hover:text-[#C8A96B]"
+  }`}
+>
+  Contact
+</Link>
 
-        </ul>
-
+</ul>
       </div>
 
     </nav>

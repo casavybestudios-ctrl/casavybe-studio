@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 
 import logo from "../assets/logo.png";
 
+import { Link } from "react-router-dom";
+
 export default function Footer() {
   return (
     <footer className="bg-black text-zinc-300 border-t border-white/10 pt-24">
@@ -79,34 +81,51 @@ export default function Footer() {
             <ul className="space-y-5 text-zinc-400">
 
               <li>
-                <a href="/" className="hover:text-[#C8A96B] transition duration-300">
-                  Home
-                </a>
+                <Link
+  to="/"
+  className="hover:text-[#C8A96B] transition duration-300"
+>
+  Home
+</Link>
               </li>
 
               <li>
-                <a href="#about" className="hover:text-[#C8A96B] transition duration-300">
-                  About
-                </a>
-              </li>
+
+  <Link
+    to="/about"
+    className="hover:text-[#C8A96B] transition duration-300"
+  >
+    About
+  </Link>
+
+</li>
 
               <li>
-                <a href="#services" className="hover:text-[#C8A96B] transition duration-300">
-                  Services
-                </a>
-              </li>
+  <Link
+    to="/services"
+    className="hover:text-[#C8A96B] transition duration-300"
+  >
+    Services
+  </Link>
+</li>
+
+<li>
+  <Link
+    to="/projects"
+    className="hover:text-[#C8A96B] transition duration-300"
+  >
+    Projects
+  </Link>
+</li>
 
               <li>
-                <a href="#portfolio" className="hover:text-[#C8A96B] transition duration-300">
-                  Portfolio
-                </a>
-              </li>
-
-              <li>
-                <a href="#contact" className="hover:text-[#C8A96B] transition duration-300">
-                  Contact
-                </a>
-              </li>
+  <Link
+    to="/contact"
+    className="hover:text-[#C8A96B] transition duration-300"
+  >
+    Contact
+  </Link>
+</li>
 
             </ul>
 
@@ -174,6 +193,8 @@ export default function Footer() {
 
         {/* BOTTOM BAR */}
         <div className="border-t border-white/10 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+
+        <div className="w-full h-px bg-gradient-to-r from-transparent via-[#C8A96B]/40 to-transparent mb-10" />
 
           <p className="text-zinc-600 text-sm">
             © 2026 CasaVybe Studio. All rights reserved.

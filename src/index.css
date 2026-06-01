@@ -18,3 +18,12 @@ body {
 .serif {
   font-family: 'Cormorant Garamond', serif;
 }
+@keyframes slowZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
