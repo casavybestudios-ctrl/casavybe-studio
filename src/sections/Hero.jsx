@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { FaArrowRight } from "react-icons/fa";
-import heroImage from "../assets/hero.jpg";
+import heroImage from "../assets/hero.png";
 
 export default function Hero() {
   return (
