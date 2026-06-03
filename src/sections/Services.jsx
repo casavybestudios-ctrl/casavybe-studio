@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 import {
   Sofa,
@@ -137,12 +138,12 @@ export default function Services() {
         {/* BUTTON */}
         <div className="flex justify-center mt-20">
 
-          <a
-            href="/services"
-            className="border border-[#C8A96B] text-[#C8A96B] px-10 py-4 tracking-[3px] uppercase text-sm hover:bg-[#C8A96B] hover:text-black transition-all duration-500"
-          >
-            Explore All Services
-          </a>
+         <Link
+  to="/services"
+  className="border border-[#C8A96B] text-[#C8A96B] px-10 py-4 tracking-[3px] uppercase text-sm hover:bg-[#C8A96B] hover:text-black transition-all duration-300"
+>
+  Explore All Services
+</Link>
 
         </div>
 

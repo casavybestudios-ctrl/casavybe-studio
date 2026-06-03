@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { FaArrowRight } from "react-icons/fa";
 import heroImage from "../assets/hero.png";
+import { Link } from "react-router-dom";
 
 export default function Hero() {
   return (
@@ -61,23 +62,30 @@ export default function Hero() {
         {/* BUTTONS */}
         <div className="mt-10 flex flex-col md:flex-row items-center justify-center gap-5">
 
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.98 }}
-            className="bg-[#C8A96B] text-black px-8 py-4 uppercase tracking-widest text-sm flex items-center gap-3"
-          >
-            Explore Our Work
-            <FaArrowRight />
-          </motion.button>
+          <Link to="/projects">
+  <motion.button
+    whileHover={{ scale: 1.05 }}
+    whileTap={{ scale: 0.98 }}
+    className="bg-[#C8A96B] text-black px-8 py-4 uppercase tracking-widest text-sm flex items-center gap-3"
+  >
+    Explore Our Work
+    <FaArrowRight />
+  </motion.button>
+</Link>
 
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.98 }}
-            className="border border-white/20 px-8 py-4 uppercase tracking-widest text-sm hover:border-[#C8A96B] transition"
-          >
-            Book a Consultation
-          </motion.button>
-
+          <a
+  href="https://wa.me/919944708775"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <motion.button
+    whileHover={{ scale: 1.05 }}
+    whileTap={{ scale: 0.98 }}
+    className="border border-white/20 px-8 py-4 uppercase tracking-widest text-sm hover:border-[#C8A96B] transition"
+  >
+    Book a Consultation
+  </motion.button>
+</a>
         </div>
 
       </div>
